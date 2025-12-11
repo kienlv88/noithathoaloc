@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nội Thất Hòa Lộc - Thiết kế & Thi công Nội thất</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Nội Thất Hòa Lộc - thiết kế & thi công nội thất gỗ sang trọng, hiện đại cho căn hộ, nhà phố, biệt thự. Tập trung bố cục gọn, vật liệu cao cấp, ánh sáng tinh tế. Hotline 0988 442 977."
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --bg: #f5f3ef; /* nền be sáng */
+        --bg-soft: #f9f7f4;
+        --surface: #ffffff;
+        --primary: #111111; /* đen sang */
+        --accent: #c9a16b; /* vàng champagne */
+        --text: #222222;
+        --muted: #7a7a7a;
+        --border-soft: #e2ddd4;
+        --radius-lg: 18px;
+        --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.06);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont,
+          sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 16px;
+      }
+
+      /* HEADER */
+      .header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(245, 243, 239, 0.97);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 0;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .logo-mark {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Playfair Display", serif;
+        font-size: 18px;
+        color: var(--primary);
+        background: #fff7ea;
+        overflow: hidden;
+      }
+
+      .logo-mark img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+      }
+
+      .logo-text {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .logo-title {
+        font-family: "Playfair Display", serif;
+        font-size: 18px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .logo-sub {
+        font-size: 11px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        font-size: 14px;
+      }
+
+      .nav a {
+        position: relative;
+        padding-bottom: 2px;
+      }
+
+      .nav a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 1px;
+        background: var(--accent);
+        transition: width 0.2s ease;
+      }
+
+      .nav a:hover::after {
+        width: 100%;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 999px;
+        padding: 8px 18px;
+        border: 1px solid transparent;
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        white-space: nowrap;
+        background: transparent;
+      }
+
+      .btn-primary {
+        background: var(--primary);
+        color: #ffffff;
+      }
+
+      .btn-primary:hover {
+        background: #000000;
+        transform: translateY(-1px);
+        box-shadow: 0 14px 32px rgba(0, 0, 0, 0.18);
+      }
+
+      .btn-ghost {
+        border-color: rgba(0, 0, 0, 0.12);
+        color: var(--primary);
+        background: rgba(255, 255, 255, 0.7);
+      }
+
+      .btn-ghost:hover {
+        background: #ffffff;
+        border-color: rgba(0, 0, 0, 0.2);
+      }
+
+      .nav-toggle {
+        display: none;
+        flex-direction: column;
+        gap: 4px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+      }
+
+      .nav-toggle span {
+        width: 18px;
+        height: 2px;
+        border-radius: 999px;
+        background: var(--primary);
+      }
+
+      /* HERO */
+      .hero {
+        padding: 60px 0 40px;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.6fr);
+        gap: 32px;
+        align-items: center;
+      }
+
+      .eyebrow {
+        font-size: 11px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 10px;
+      }
+
+      .hero-title {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(30px, 3.4vw, 38px);
+        line-height: 1.15;
+        margin-bottom: 12px;
+      }
+
+      .hero-title span {
+        color: var(--accent);
+      }
+
+      .hero-text {
+        font-size: 14px;
+        color: var(--muted);
+        margin-bottom: 20px;
+        max-width: 420px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 16px;
+      }
+
+      .hero-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      .hero-meta strong {
+        font-size: 16px;
+        color: var(--primary);
+        display: block;
+      }
+
+      .hero-right {
+        background: var(--surface);
+        border-radius: 22px;
+        padding: 18px 18px 16px;
+        box-shadow: var(--shadow-soft);
+      }
+
+      /* SLIDER GENERIC */
+      .slider {
+        position: relative;
+        overflow: hidden;
+        border-radius: 18px;
+        height: 260px;
+        background: #844646;
+      }
+
+      .slide-track {
+        display: flex;
+        height: 100%;
+        transition: transform 0.5s ease;
+      }
+
+      .slide {
+        min-width: 100%;
+        height: 100%;
+        position: relative;
+        color: #ffffff;
+        cursor: pointer;
+      }
+
+      .slide-image {
+        position: absolute;
+        inset: 0;
+        background-size: cover;
+        background-position: center;
+        filter: brightness(0.7);
+      }
+
+      .slide-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .slide-content {
+        position: absolute;
+        inset: auto 16px 16px 16px;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .slide-tag {
+        font-size: 10px;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        opacity: 0.7;
+      }
+
+      .slide-title {
+        font-size: 16px;
+        font-weight: 500;
+      }
+
+      .slide-meta {
+        font-size: 12px;
+        opacity: 0.8;
+      }
+
+      .slider-controls {
+        position: absolute;
+        inset: 12px 12px auto auto;
+        display: flex;
+        gap: 6px;
+        z-index: 2;
+      }
+
+      .slider-btn {
+        width: 26px;
+        height: 26px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        background: rgba(0, 0, 0, 0.2);
+        color: #fff;
+        font-size: 13px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        backdrop-filter: blur(10px);
+      }
+
+      .slider-dots {
+        position: absolute;
+        inset: auto 0 10px 0;
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+        z-index: 2;
+      }
+
+      .slider-dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        background: transparent;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+
+      .slider-dot.active {
+        width: 16px;
+        background: #ffffff;
+      }
+
+      .hero-note {
+        font-size: 12px;
+        color: var(--muted);
+        margin-top: 10px;
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+
+      /* SECTION GENERIC */
+      section {
+        padding: 40px 0;
+      }
+
+      .section-head {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 24px;
+      }
+
+      .section-title {
+        font-family: "Playfair Display", serif;
+        font-size: 22px;
+      }
+
+      .section-sub {
+        font-size: 13px;
+        color: var(--muted);
+        max-width: 380px;
+      }
+
+      /* SERVICES */
+      .services {
+        background: var(--bg-soft);
+      }
+
+      .service-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .service-card {
+        background: var(--surface);
+        border-radius: var(--radius-lg);
+        padding: 16px 16px 18px;
+        border: 1px solid var(--border-soft);
+        font-size: 13px;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .service-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+      }
+
+      .service-label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        color: var(--muted);
+        margin-bottom: 4px;
+      }
+
+      .service-name {
+        font-weight: 500;
+        margin-bottom: 6px;
+      }
+
+      .service-text {
+        color: var(--muted);
+        margin-bottom: 6px;
+      }
+
+      .service-meta {
+        font-size: 12px;
+        color: #999;
+      }
+
+      /* PROJECTS (MÔ TẢ CONCEPT) */
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .project-card {
+        background: var(--surface);
+        border-radius: 14px;
+        border: 1px solid var(--border-soft);
+        overflow: hidden;
+        font-size: 13px;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .project-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+      }
+
+      .project-thumb {
+        height: 140px;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-color: #222;
+      }
+
+      .project-body {
+        padding: 10px 12px 12px;
+      }
+
+      .project-location {
+        font-size: 11px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 4px;
+      }
+
+      .project-name {
+        font-weight: 500;
+        margin-bottom: 4px;
+      }
+
+      .project-meta {
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      /* PROCESS - QUY TRÌNH */
+      .process-section {
+        background: var(--bg);
+      }
+
+      .process-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .process-card {
+        background: var(--surface);
+        border-radius: 14px;
+        border: 1px solid var(--border-soft);
+        padding: 14px 14px 16px;
+        font-size: 13px;
+      }
+
+      .process-step {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        color: var(--muted);
+        margin-bottom: 4px;
+      }
+
+      .process-title {
+        font-weight: 500;
+        margin-bottom: 4px;
+      }
+
+      .process-text {
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      /* GALLERY - ẢNH CÔNG TRÌNH */
+      .gallery {
+        background: var(--bg-soft);
+      }
+
+      .gallery-wrapper {
+        background: var(--surface);
+        border-radius: var(--radius-lg);
+        padding: 16px;
+        box-shadow: var(--shadow-soft);
+      }
+
+      .gallery-slider {
+        height: 320px;
+        margin-bottom: 10px;
+      }
+
+      .gallery-caption {
+        font-size: 12px;
+        color: var(--muted);
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      /* LIGHTBOX */
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.8);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 100;
+      }
+
+      .lightbox.show {
+        display: flex;
+      }
+
+      .lightbox img {
+        max-width: 90%;
+        max-height: 90%;
+        border-radius: 10px;
+      }
+
+      /* CONTACT */
+      .contact {
+        padding-bottom: 50px;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr);
+        gap: 24px;
+        align-items: flex-start;
+      }
+
+      .contact-card {
+        background: var(--surface);
+        border-radius: var(--radius-lg);
+        padding: 18px 18px 20px;
+        box-shadow: var(--shadow-soft);
+        font-size: 13px;
+      }
+
+      .contact-title {
+        font-family: "Playfair Display", serif;
+        font-size: 20px;
+        margin-bottom: 6px;
+      }
+
+      .contact-text {
+        color: var(--muted);
+        margin-bottom: 12px;
+      }
+
+      .contact-item {
+        margin-bottom: 6px;
+      }
+
+      .contact-item span {
+        font-weight: 500;
+      }
+
+      .form {
+        display: grid;
+        gap: 12px;
+      }
+
+      .form-row-2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .field {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        font-size: 12px;
+      }
+
+      .field label {
+        color: var(--muted);
+      }
+
+      .field input,
+      .field select,
+      .field textarea {
+        border-radius: 10px;
+        border: 1px solid var(--border-soft);
+        padding: 8px 10px;
+        font-family: inherit;
+        font-size: 13px;
+        outline: none;
+        background: #ffffff;
+      }
+
+      .field textarea {
+        min-height: 90px;
+        resize: vertical;
+      }
+
+      .field input:focus,
+      .field select:focus,
+      .field textarea:focus {
+        border-color: var(--accent);
+      }
+
+      .form-note {
+        font-size: 11px;
+        color: var(--muted);
+      }
+
+      /* FLOATING CALL BUTTON */
+      .floating-call {
+        position: fixed;
+        right: 16px;
+        bottom: 16px;
+        padding: 10px 18px;
+        border-radius: 999px;
+        background: #111111;
+        color: #ffffff;
+        font-size: 13px;
+        font-weight: 500;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        z-index: 50;
+      }
+
+      .floating-call:hover {
+        background: #000000;
+      }
+
+      /* FOOTER */
+      .footer {
+        border-top: 1px solid rgba(0, 0, 0, 0.06);
+        padding: 18px 0;
+        font-size: 11px;
+        color: var(--muted);
+      }
+
+      .footer-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .footer-links {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 900px) {
+        .hero-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .hero-right {
+          order: -1;
+        }
+        .service-grid,
+        .projects-grid,
+        .process-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .contact-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .gallery-slider {
+          height: 260px;
+        }
+      }
+
+      @media (max-width: 720px) {
+        .nav {
+          position: absolute;
+          inset: 52px 0 auto;
+          flex-direction: column;
+          background: rgba(245, 243, 239, 0.98);
+          padding: 10px 16px 12px;
+          border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+          transform: translateY(-130%);
+          opacity: 0;
+          pointer-events: none;
+          transition: all 0.2s ease;
+        }
+
+        .nav.show {
+          transform: translateY(0);
+          opacity: 1;
+          pointer-events: auto;
+        }
+
+        .btn-primary.nav-cta {
+          width: 100%;
+          justify-content: center;
+        }
+
+        .nav-toggle {
+          display: flex;
+        }
+
+        .section-head {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .service-grid,
+        .projects-grid,
+        .process-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+
+      @media (max-width: 480px) {
+        .hero {
+          padding-top: 40px;
+        }
+        .hero-title {
+          font-size: 26px;
+        }
+        .hero-actions {
+          flex-direction: column;
+        }
+        .btn {
+          width: 100%;
+        }
+        .form-row-2 {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .slider {
+          height: 230px;
+        }
+        .gallery-slider {
+          height: 220px;
+        }
+        .floating-call {
+          right: 12px;
+          bottom: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container header-inner">
+        <a href="#home" class="logo">
+          <div class="logo-mark">
+            <img src="logo.png" alt="Nội Thất Hòa Lộc" />
+          </div>
+          <div class="logo-text">
+            <div class="logo-title">Nội Thất Hòa Lộc</div>
+            <div class="logo-sub">Thiết kế và thi công</div>
+          </div>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Mở menu">
+          <span></span><span></span>
+        </button>
+
+        <nav class="nav" id="nav">
+          <a href="#services">Dịch vụ</a>
+          <a href="#projects">Dự án</a>
+          <a href="#gallery">Ảnh công trình</a>
+          <a href="#contact">Liên hệ</a>
+          <a href="#contact" class="btn btn-primary nav-cta"
+            >Gọi: 0988 442 977</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO + SLIDER -->
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div>
+            <div class="eyebrow">Nội thất gỗ cao cấp</div>
+            <h1 class="hero-title">
+              Nội Thất Hòa Lộc<br />
+              <span>Kiến tạo không gian, nâng tầm phong cách</span>
+            </h1>
+            <p class="hero-text">
+              Thiết kế & thi công nội thất gỗ, nhà gỗ cổ truyền – Gìn giữ nét gỗ
+              Việt
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary"
+                >Xem dự án tiêu biểu</a
+              >
+              <a href="tel:0988442977" class="btn btn-ghost"
+                >Gọi ngay: 0988 442 977</a
+              >
+            </div>
+
+            <div class="hero-meta">
+              <div>
+                <strong>15+ năm</strong>
+                Kinh nghiệm thiết kế & thi công
+              </div>
+              <div>
+                <strong>100+</strong>
+                Công trình, dự án đã hoàn thiện
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <!-- SLIDER HERO -->
+            <div class="slider" id="heroSlider">
+              <div class="slide-track" id="heroTrack">
+                <!-- Slide 1 -->
+                <div class="slide">
+                  <div class="slide-image">
+                    <img src="nhago.jpg" alt="Nhà gỗ cổ truyền" />
+                  </div>
+                  <div class="slide-content">
+                    <div class="slide-tag">Nhà gỗ · Cổ truyền</div>
+                    <div class="slide-title">
+                      Gìn giữ nét gỗ nhà truyền thống Bắc Bộ
+                    </div>
+                    <div class="slide-meta">
+                      Hoa văn chạm trổ tinh sảo, luôn làm hài lòng tới mọi khách
+                      hàng
+                    </div>
+                  </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="slide">
+                  <div class="slide-image">
+                    <img
+                      src="phongkhach.jpg"
+                      alt="Nội thất phòng khách, bếp, ngủ"
+                    />
+                  </div>
+                  <div class="slide-content">
+                    <div class="slide-tag">
+                      NỘI THẤT PHÒNG KHÁCH - P.BẾP - P.NGỦ
+                    </div>
+                    <div class="slide-title">
+                      Tủ bếp gỗ, đá vân mây sang trọng
+                    </div>
+                    <div class="slide-meta">
+                      Thoải mái, tiện dụng và sang trọng
+                    </div>
+                  </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="slide">
+                  <div class="slide-image">
+                    <img src="noithattho.jpg" alt="Không gian phòng thờ" />
+                  </div>
+                  <div class="slide-content">
+                    <div class="slide-tag">không gian phòng thờ</div>
+                    <div class="slide-title">
+                      Đậm nét không gian thờ cúng Việt
+                    </div>
+                    <div class="slide-meta">
+                      Ưu tiên cảm giác thư giãn, bề mặt gỗ làm chủ đạo.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="slider-controls">
+                <button class="slider-btn" id="heroPrev" aria-label="Ảnh trước">
+                  &#10094;
+                </button>
+                <button class="slider-btn" id="heroNext" aria-label="Ảnh sau">
+                  &#10095;
+                </button>
+              </div>
+
+              <div class="slider-dots" id="heroDots">
+                <!-- dots JS sẽ tạo -->
+              </div>
+            </div>
+
+            <div class="hero-note">
+              <span
+                >Ảnh minh họa phong cách Nội Thất Hòa Lộc: gọn – sang – hiện
+                đại.</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="services" id="services">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Dịch vụ thiết kế - thi công</h2>
+            </div>
+          </div>
+
+          <div class="service-grid">
+            <div class="service-card">
+              <div class="service-label">Thiết kế</div>
+              <div class="service-name">Thiết kế nội thất trọn gói</div>
+              <p class="service-text">
+                Concept, mặt bằng, phối cảnh 3D, hồ sơ thi công – thống nhất một
+                phong cách gọn gàng, hiện đại.
+              </p>
+              <p class="service-meta">Căn hộ, nhà phố, biệt thự.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-label">Thi công</div>
+              <div class="service-name">Thi công nội thất gỗ</div>
+              <p class="service-text">
+                Tủ bếp, tủ áo, kệ TV, vách ốp gỗ, giường… sản xuất tại xưởng,
+                kiểm soát chất lượng chặt chẽ.
+              </p>
+              <p class="service-meta">
+                Gỗ tự nhiên, MDF, MDF chống ẩm, veneer cao cấp.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-label">Tư vấn</div>
+              <div class="service-name">Tư vấn bố trí & vật liệu</div>
+              <p class="service-text">
+                Gợi ý layout gọn, lối đi thoáng, nhiều tủ chứa đồ nhưng vẫn giữ
+                cảm giác nhẹ nhàng.
+              </p>
+              <p class="service-meta">Tư vấn online hoặc tại công trình.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS (MÔ TẢ CONCEPT) -->
+      <section id="projects">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Một vài concept & layout</h2>
+            </div>
+            <p class="section-sub">
+              Mỗi không gian được thiết kế với ít chi tiết nhưng chọn lọc kỹ, để
+              chất liệu gỗ và ánh sáng tự nói lên sự sang trọng.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Concept 1: Living – dining mở -->
+            <article class="project-card">
+              <div
+                class="project-thumb"
+                style="background-image: url('nhago.jpg')"
+              ></div>
+              <div class="project-body">
+                <div class="project-location">Nhà gỗ 5 gian</div>
+                <div class="project-name">Nhà gỗ truyền thống</div>
+                <div class="project-meta">
+                  Làm từ gỗ chất lượng, hoa văn tinh sảo, làm theo lối kiến trúc
+                  nhà gỗ kẻ truyền Bắc Bộ, Cửa bức bàn đục hoa văn Long, Ly,
+                  Quy, Phụng
+                </div>
+              </div>
+            </article>
+
+            <!-- Concept 2: Biệt thự gỗ + đá -->
+            <article class="project-card">
+              <div
+                class="project-thumb"
+                style="background-image: url('phongkhach.jpg')"
+              ></div>
+              <div class="project-body">
+                <div class="project-location">
+                  Nội thất P.Khách - P.Ngủ - P. Bếp
+                </div>
+                <div class="project-name">Chất liệu gỗ tự nhiên</div>
+                <div class="project-meta">
+                  Sự kết hợp hài hòa phong cách nhà hiện đại và đồ gỗ tự nhiên
+                  mang đến sự sang trọng và tiện dụng trong ngôi nhà của bạn
+                </div>
+              </div>
+            </article>
+
+            <!-- Concept 3: Phòng ngủ master -->
+            <article class="project-card">
+              <div
+                class="project-thumb"
+                style="background-image: url('phongtho.jpg')"
+              ></div>
+              <div class="project-body">
+                <div class="project-location">Không gian phòng thờ</div>
+                <div class="project-name">Mang đến sự sự bình an tâm hồn</div>
+                <div class="project-meta">
+                  Với chất liệu gỗ tự nhiên và sự tận tâm của thợ lành nghề luôn
+                  mang đến không gian thờ trang trọng và ấm cùng tới gia chủ
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROCESS - QUY TRÌNH 4 BƯỚC -->
+      <section class="process-section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Quy trình làm việc</h2>
+            </div>
+            <p class="section-sub">
+              Hòa Lộc đồng hành với bạn từ bước lên ý tưởng đến khi bàn giao
+              không gian hoàn thiện.
+            </p>
+          </div>
+
+          <div class="process-grid">
+            <div class="process-card">
+              <div class="process-step">Bước 01</div>
+              <div class="process-title">Lắng nghe & khảo sát</div>
+              <div class="process-text">
+                Tìm hiểu nhu cầu, phong cách, ngân sách; khảo sát hiện trạng
+                công trình.
+              </div>
+            </div>
+            <div class="process-card">
+              <div class="process-step">Bước 02</div>
+              <div class="process-title">Thiết kế concept & layout</div>
+              <div class="process-text">
+                Đề xuất mặt bằng, concept, phối cảnh 3D; chỉnh sửa đến khi thống
+                nhất.
+              </div>
+            </div>
+            <div class="process-card">
+              <div class="process-step">Bước 03</div>
+              <div class="process-title">Sản xuất & thi công</div>
+              <div class="process-text">
+                Sản xuất tại xưởng, hoàn thiện tại công trình theo hồ sơ chi
+                tiết.
+              </div>
+            </div>
+            <div class="process-card">
+              <div class="process-step">Bước 04</div>
+              <div class="process-title">Bàn giao & bảo hành</div>
+              <div class="process-text">
+                Nghiệm thu, bàn giao không gian; bảo hành và hỗ trợ sử dụng sau
+                thi công.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY - ẢNH CÔNG TRÌNH -->
+      <section class="gallery" id="gallery">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Ảnh công trình thực tế</h2>
+            </div>
+            <p class="section-sub">Slide ảnh công trình, dự án đã hoàn thành</p>
+          </div>
+
+          <div class="gallery-wrapper">
+            <!-- SLIDER GALLERY -->
+            <div class="slider gallery-slider" id="gallerySlider">
+              <div class="slide-track" id="galleryTrack">
+                <!-- Ảnh 1 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('28.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 2 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('30.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title">T</div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 3 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('31.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 4 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('32.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 5 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('15.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 5 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('11.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 5 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('12.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 5 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('14.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 5 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('17.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 5 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('10.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 5 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('5.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 5 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('1.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 5 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('45.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+                <!-- Ảnh 5 -->
+                <div class="slide">
+                  <div
+                    class="slide-image"
+                    style="background-image: url('46.jpg')"
+                  ></div>
+                  <div class="slide-content">
+                    <div class="slide-tag"></div>
+                    <div class="slide-title"></div>
+                    <div class="slide-meta"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="slider-controls">
+                <button
+                  class="slider-btn"
+                  id="galleryPrev"
+                  aria-label="Ảnh trước"
+                >
+                  &#10094;
+                </button>
+                <button
+                  class="slider-btn"
+                  id="galleryNext"
+                  aria-label="Ảnh sau"
+                >
+                  &#10095;
+                </button>
+              </div>
+
+              <div class="slider-dots" id="galleryDots">
+                <!-- JS tạo dots -->
+              </div>
+            </div>
+
+            <div class="gallery-caption">
+              <span>Album ảnh công trình thực tế đã thi công</span>
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LIGHTBOX ẢNH CÔNG TRÌNH -->
+      <div id="lightbox" class="lightbox">
+        <img id="lightboxImg" src="" alt="Ảnh công trình Nội Thất Hòa Lộc" />
+      </div>
+
+      <!-- CONTACT -->
+      <section class="contact" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Đặt lịch tư vấn nhanh</h2>
+            </div>
+            <p class="section-sub">
+              Hãy để thông tin của bạn, chúng tôi sẽ phản hồi sớm nhất có thể
+              cho bạn
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <h3 class="contact-title">Nội Thất Hòa Lộc</h3>
+              <p class="contact-text">
+                Thiết kế & thi công nội thất gỗ, nhà gỗ cổ truyền
+              </p>
+
+              <div class="contact-item">
+                <span>Hotline:</span> <a href="tel:0988442977">0988 442 977</a>
+              </div>
+              <div class="contact-item">
+                <span>Zalo:</span> 0988 442 977 (Nội Thất Hòa Lộc)
+              </div>
+              <div class="contact-item">
+                <span>Email:</span> noithathoaloc@gmail.com
+              </div>
+              <div class="contact-item">
+                <span>Showroom / xưởng:</span> Thôn Tam Hòa - Xã Hoa Lộc - Tỉnh
+                Thanh Hóa
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <form class="form" id="contactForm">
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="name">Họ tên</label>
+                    <input id="name" type="text" placeholder="Tên của bạn" />
+                  </div>
+                  <div class="field">
+                    <label for="phone">Số điện thoại</label>
+                    <input id="phone" type="tel" placeholder="0988 442 977" />
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="type">Loại không gian</label>
+                    <select id="type">
+                      <option>Chọn loại không gian</option>
+                      <option>Căn hộ</option>
+                      <option>Nhà phố</option>
+                      <option>Biệt thự</option>
+                      <option>Văn phòng nhỏ</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="area">Diện tích (m²)</label>
+                    <input id="area" type="text" placeholder="Ví dụ: 80" />
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="note">Phong cách & nhu cầu chính</label>
+                  <textarea
+                    id="note"
+                    placeholder="Ví dụ: tông gỗ trầm, ít chi tiết, nhiều tủ chứa, ưu tiên gọn gàng..."
+                  ></textarea>
+                </div>
+
+                <p class="form-note">
+                  * Hòa Lộc cam kết không spam, chỉ liên hệ khi có lịch tư vấn
+                  rõ ràng.
+                </p>
+
+                <button type="submit" class="btn btn-primary">
+                  Gửi yêu cầu tư vấn
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>© 2025 Nội Thất Hòa Lộc. All rights reserved.</div>
+        <div class="footer-links">
+          <span>Facebook</span>
+          <span>Zalo</span>
+          <span>Instagram</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Nút gọi nhanh nổi -->
+    <a href="tel:0988442977" class="floating-call">Gọi: 0988 442 977</a>
+
+    <script>
+      // Toggle menu mobile
+      const navToggle = document.getElementById("navToggle");
+      const nav = document.getElementById("nav");
+
+      navToggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+      });
+
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          nav.classList.remove("show");
+        });
+      });
+
+      // --- HERO SLIDER ---
+      const heroTrack = document.getElementById("heroTrack");
+      const heroSlides = heroTrack.querySelectorAll(".slide");
+      const heroDotsContainer = document.getElementById("heroDots");
+      const heroPrev = document.getElementById("heroPrev");
+      const heroNext = document.getElementById("heroNext");
+
+      let heroIndex = 0;
+      const heroTotal = heroSlides.length;
+      const heroDots = [];
+
+      for (let i = 0; i < heroTotal; i++) {
+        const dot = document.createElement("button");
+        dot.className = "slider-dot" + (i === 0 ? " active" : "");
+        dot.setAttribute("aria-label", "Chuyển tới ảnh " + (i + 1));
+        dot.addEventListener("click", () => heroGoTo(i));
+        heroDotsContainer.appendChild(dot);
+        heroDots.push(dot);
+      }
+
+      function heroUpdate() {
+        heroTrack.style.transform = `translateX(-${heroIndex * 100}%)`;
+        heroDots.forEach((d, i) =>
+          d.classList.toggle("active", i === heroIndex)
+        );
+      }
+
+      function heroGoTo(i) {
+        heroIndex = (i + heroTotal) % heroTotal;
+        heroUpdate();
+      }
+
+      heroPrev.addEventListener("click", () => heroGoTo(heroIndex - 1));
+      heroNext.addEventListener("click", () => heroGoTo(heroIndex + 1));
+
+      let heroAuto = setInterval(() => {
+        heroGoTo(heroIndex + 1);
+      }, 6000);
+
+      const heroSliderEl = document.getElementById("heroSlider");
+      heroSliderEl.addEventListener("mouseenter", () =>
+        clearInterval(heroAuto)
+      );
+      heroSliderEl.addEventListener("mouseleave", () => {
+        heroAuto = setInterval(() => {
+          heroGoTo(heroIndex + 1);
+        }, 6000);
+      });
+
+      // --- GALLERY SLIDER ---
+      const galleryTrack = document.getElementById("galleryTrack");
+      const gallerySlides = galleryTrack.querySelectorAll(".slide");
+      const galleryDotsContainer = document.getElementById("galleryDots");
+      const galleryPrev = document.getElementById("galleryPrev");
+      const galleryNext = document.getElementById("galleryNext");
+
+      let galleryIndex = 0;
+      const galleryTotal = gallerySlides.length;
+      const galleryDots = [];
+
+      for (let i = 0; i < galleryTotal; i++) {
+        const dot = document.createElement("button");
+        dot.className = "slider-dot" + (i === 0 ? " active" : "");
+        dot.setAttribute("aria-label", "Chuyển tới ảnh công trình " + (i + 1));
+        dot.addEventListener("click", () => galleryGoTo(i));
+        galleryDotsContainer.appendChild(dot);
+        galleryDots.push(dot);
+      }
+
+      function galleryUpdate() {
+        galleryTrack.style.transform = `translateX(-${galleryIndex * 100}%)`;
+        galleryDots.forEach((d, i) =>
+          d.classList.toggle("active", i === galleryIndex)
+        );
+      }
+
+      function galleryGoTo(i) {
+        galleryIndex = (i + galleryTotal) % galleryTotal;
+        galleryUpdate();
+      }
+
+      galleryPrev.addEventListener("click", () =>
+        galleryGoTo(galleryIndex - 1)
+      );
+      galleryNext.addEventListener("click", () =>
+        galleryGoTo(galleryIndex + 1)
+      );
+
+      let galleryAuto = setInterval(() => {
+        galleryGoTo(galleryIndex + 1);
+      }, 7000);
+
+      const gallerySliderEl = document.getElementById("gallerySlider");
+      gallerySliderEl.addEventListener("mouseenter", () =>
+        clearInterval(galleryAuto)
+      );
+      gallerySliderEl.addEventListener("mouseleave", () => {
+        galleryAuto = setInterval(() => {
+          galleryGoTo(galleryIndex + 1);
+        }, 7000);
+      });
+
+      // --- LIGHTBOX ẢNH CÔNG TRÌNH ---
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightboxImg");
+
+      gallerySlides.forEach((slide) => {
+        const bg = slide.querySelector(".slide-image");
+        slide.addEventListener("click", () => {
+          const style = bg.style.backgroundImage;
+          const url = style.replace(/^url\(["']?/, "").replace(/["']?\)$/, "");
+          lightboxImg.src = url;
+          lightbox.classList.add("show");
+        });
+      });
+
+      lightbox.addEventListener("click", () => {
+        lightbox.classList.remove("show");
+      });
+
+      // --- FORM VALIDATION ĐƠN GIẢN ---
+      const contactForm = document.getElementById("contactForm");
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("name").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+
+        if (!name || !phone) {
+          alert("Vui lòng nhập ít nhất Họ tên và Số điện thoại.");
+          return;
+        }
+
+        // Sau này có thể gửi dữ liệu lên server / Google Sheet
+        alert(
+          "Cảm ơn bạn! Nội Thất Hòa Lộc sẽ liên hệ tư vấn trong thời gian sớm nhất."
+        );
+
+        contactForm.reset();
+      });
+    </script>
+  </body>
+</html>
